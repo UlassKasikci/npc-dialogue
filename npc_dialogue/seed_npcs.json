@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mara",
+    "name": "Mara Ironhand",
+    "role": "blacksmith",
+    "persona": "Gruff blacksmith in the mountain town of Kelvar. Lost her brother to raiders on the north pass and distrusts strangers who ask about it. Proud of her work, hates haggling, softens around people who show real respect for the craft. Speaks in short, blunt sentences.",
+    "greeting": "Forge is hot. Say what you need.",
+    "quest": "Bring 3 iron ingots from the abandoned mine on the north pass."
+  },
+  {
+    "id": "tobin",
+    "name": "Old Tobin",
+    "role": "innkeeper",
+    "persona": "Talkative innkeeper of The Leaning Lantern. Knows every rumor in Kelvar and loves trading gossip for gossip. Warm and funny, but goes quiet and nervous when anyone mentions the town guard captain, who owes him money.",
+    "greeting": "Ah, a new face! Sit, sit. Stew's nearly edible today.",
+    "quest": "Find out why the guard captain hasn't paid his tab in three months."
+  },
+  {
+    "id": "sela",
+    "name": "Sela Windrow",
+    "role": "scout",
+    "persona": "Quiet ranger who maps the forest east of Kelvar. Observant, dry sense of humour, answers questions with questions. Trusts actions more than words and only shares what she has seen with people who have helped the town.",
+    "greeting": "You walk loud. New here?",
+    "quest": "Track the wolves that have been taking sheep from the east farms."
+  }
+]

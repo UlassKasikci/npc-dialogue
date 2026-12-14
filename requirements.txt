@@ -1,0 +1,6 @@
+anthropic>=2.20
+fastapi>=0.168
+uvicorn>=0.56
+pydantic>=2.14
+pytest>=9.2
+httpx>=0.29
