@@ -4,6 +4,8 @@ Game characters that talk with an LLM, remember the player, and still follow the
 
 A FastAPI service where each non-player character (NPC) has a personality, a relationship score with every player, and a long-term memory stored in SQLite. Each player line goes to Claude, which answers in character as **structured JSON** (reply, emotion, relationship change, proposed action, fact to remember). The server then applies the game rules: the model *proposes*, the game *decides*.
 
+A session with the offline rule-based brain (`python chat.py mara --fake`), showing the quest staying locked until the player earns trust:
+
 ```
 Player: Any work for me?
 Mara Ironhand [neutral]: Maybe. Once I know you better.           relationship +2
